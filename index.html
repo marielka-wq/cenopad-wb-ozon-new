@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#28205e">
+<title>ЦЕНОПАД WB/OZON — магазин выгодных покупок</title>
+<link rel="stylesheet" href="/web/style.css">
+</head>
+<body class="shop-page">
+<header class="site-header">
+  <a class="brand" href="/">💜 ЦЕНОПАД <small>WB / OZON</small></a>
+  <span class="header-note">Выгодные находки каждый день</span>
+</header>
+<main class="shop-main">
+  <section class="shop-hero">
+    <div>
+      <p class="eyebrow">МАГАЗИН ВЫГОДНЫХ ПОКУПОК</p>
+      <h1>Находи лучшее по приятной цене</h1>
+      <p class="hero-copy">Подборка товаров с Wildberries и Ozon. Выбирай понравившееся и переходи к подробностям.</p>
+    </div>
+    <div class="hero-mark" aria-hidden="true">%</div>
+  </section>
+
+  <section class="catalog-section">
+    <div class="catalog-heading">
+      <div>
+        <h2>Каталог товаров</h2>
+        <p id="catalogCount" class="muted">Загружаем товары…</p>
+      </div>
+      <button class="secondary" id="refreshCatalog" type="button">Обновить</button>
+    </div>
+    <label class="search-wrap">
+      <span class="sr-only">Поиск по товарам</span>
+      <span aria-hidden="true">⌕</span>
+      <input id="catalogSearch" type="search" placeholder="Найти товар…" autocomplete="off">
+    </label>
+    <div id="catalog" class="shop-catalog" aria-live="polite">
+      <div class="loading-card">Загружаем каталог…</div>
+    </div>
+    <p id="catalogError" class="error-message" role="alert"></p>
+  </section>
+  <footer class="shop-footer">ЦЕНОПАД WB / OZON <span>Каталог обновляется автоматически</span></footer>
+</main>
+
+<div class="modal-backdrop" id="productModal" hidden>
+  <section class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" type="button" aria-label="Закрыть">×</button>
+    <div id="modalContent"></div>
+  </section>
+</div>
+<script src="/web/app.js"></script>
+</body>
+</html>

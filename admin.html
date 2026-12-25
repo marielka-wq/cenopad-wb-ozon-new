@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ЦЕНОПАД WB/OZON — админ-панель</title>
+<link rel="stylesheet" href="/web/style.css">
+</head>
+<body class="admin-page">
+<header><a class="brand" href="/">💜 ЦЕНОПАД <small>WB / OZON</small></a><span>Панель управления</span></header>
+<main>
+<section class="hero"><h1>Управление магазином</h1><p>Создавай карточки, публикуй товары в тестовой группе MAX и проверяй каталог.</p><p><a href="/">← Открыть магазин</a></p></section>
+<section class="panel">
+<h2>Добавить товар</h2>
+<div class="grid">
+<label>Название<input id="title" placeholder="Например, беспроводные наушники"></label>
+<label>Цена, ₽<input id="price" type="number" min="1" step="0.01" placeholder="1490"></label>
+<label>Количество<input id="qty" type="number" min="1" value="1"></label>
+<label>Ссылка для сравнения<input id="compare" placeholder="https://..."></label>
+<label class="wide">Ссылка на фото<input id="image" placeholder="https://..."></label>
+<label class="wide">Описание<textarea id="description" rows="3"></textarea></label>
+<label class="wide">Секрет администратора<input id="secret" type="password" placeholder="Значение ADMIN_SECRET из .env"></label>
+</div>
+<button id="create" type="button">Создать и опубликовать товар</button><div id="result" class="result" aria-live="polite"></div>
+</section>
+<section class="panel">
+<h2>Каталог опубликованных товаров</h2><button class="secondary" id="refresh" type="button">Обновить</button><div id="catalog" class="catalog"></div>
+</section>
+<section class="panel">
+<h2>Обычный пост в тестовую группу</h2>
+<label>Текст<textarea id="postText" rows="3" placeholder="Текст сообщения..."></textarea></label>
+<button id="sendPost" type="button">Опубликовать пост</button><div id="postResult" class="result" aria-live="polite"></div>
+</section>
+</main>
+<script src="/web/admin.js"></script>
+</body></html>
